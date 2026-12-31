@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kourva&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 1430, Total Commits  : 2957, Total PRs: 402, Total Issues: 2, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Stars Earned: 1437, Total Commits  : 2958, Total PRs: 402, Total Issues: 2, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 35.76779188198003;
+        stroke-dashoffset: 35.75055687890955;
       }
     }
   
